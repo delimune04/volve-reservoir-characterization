@@ -1,0 +1,9 @@
+# Volve data is never committed: the licence forbids redistribution as a product,
+# and the files are large. Put them in data/raw/ locally.
+data/
+*.las
+*.segy
+*.sgy
+__pycache__/
+*.egg-info/
+.pytest_cache/
