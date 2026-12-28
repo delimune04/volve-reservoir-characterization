@@ -10,6 +10,10 @@ An end-to-end reservoir characterization of Equinor's **Volve field** (Norwegian
 | 4. ML porosity | Porosity from logs with a held-out well | Blind-well error vs. deterministic result | Planned |
 | 5. Write-up | Summary figure, report, DOI | — | Planned |
 
+## How this is being built
+
+The code in `src/volve_rc/` is an AI-assisted first draft. I am rebuilding it one module at a time in [`modules/`](modules/) (notebooks in Korean), checking each function against the tests before it replaces the draft. No Volve results are reported yet.
+
 ## Stage 1: Petrophysics
 
 `src/volve_rc/petrophysics.py`

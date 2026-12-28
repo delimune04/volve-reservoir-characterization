@@ -4,8 +4,8 @@
 
 | 모듈 | 직접 만드는 것 | 끝났다는 기준 | 상태 |
 |---|---|---|---|
-| 1. 파이썬 되살리기 | `clean`, `sand_fraction` | 노트북의 확인 17개 통과 | [노트북](01_python_refresh.ipynb) 준비됨 |
-| 2. LAS 파일 읽기 | `read_las` | 실제 유정 1개를 표로 읽기 | 예정 |
+| 1. 파이썬 되살리기 | `clean`, `sand_fraction` | 노트북의 확인 17개 통과 | [Colab에서 열기](https://colab.research.google.com/github/delimune04/volve-reservoir-characterization/blob/main/modules/01_python_refresh.ipynb) |
+| 2. LAS 파일 읽기 | `clean`, `find_curve`, `read_las` | 노트북의 확인 13개 통과, 실제 유정 1개를 표로 읽기 | [Colab에서 열기](https://colab.research.google.com/github/delimune04/volve-reservoir-characterization/blob/main/modules/02_read_las.ipynb) |
 | 3. 감마선에서 셰일 부피 | `gamma_ray_index`, `vshale` | `test_igr_and_vshale_bounds` 통과 | 예정 |
 | 4. 밀도에서 공극률 | `density_porosity`, `effective_porosity` | `test_density_porosity_known_value` 통과 | 예정 |
 | 5. 비저항에서 물 포화도 | `sw_archie` | `test_archie_inverts_resistivity_model` 통과 | 예정 |
@@ -24,4 +24,4 @@
 3. 완성한 함수를 `src/volve_rc/`에 옮기고 테스트를 돌린 뒤 직접 커밋한다.
 4. 막힌 곳과 고른 값의 이유를 한 줄씩 적는다.
 
-1번 모듈의 숫자는 연습용으로 만든 값이고 Volve 자료가 아닙니다.
+노트북에 들어 있는 숫자는 연습용으로 만든 값이고 Volve 자료가 아닙니다.
